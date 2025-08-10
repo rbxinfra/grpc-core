@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{330295B7-1CBF-41D1-825B-10873E93CC2C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Roblox.Grpc.Client.ApiControlPlane", "src\api-control-plane\Roblox.Grpc.Client.ApiControlPlane.csproj", "{AB093BED-BC70-4F8F-8763-ADA297ADBDB3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Roblox.Grpc.ClientDefaults", "src\client-defaults\Roblox.Grpc.ClientDefaults.csproj", "{4ACC4A02-C68F-4CC5-AA70-929AFA17EAFD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Roblox.Grpc.Common", "src\common\Roblox.Grpc.Common.csproj", "{60EF1FAC-7D5D-4D9C-B6EA-D31184DBBF8A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Roblox2.GrpcPrometheus", "src\prometheus\Roblox2.GrpcPrometheus.csproj", "{AF84830C-8829-4DF4-897A-80A071CE2019}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB093BED-BC70-4F8F-8763-ADA297ADBDB3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AB093BED-BC70-4F8F-8763-ADA297ADBDB3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AB093BED-BC70-4F8F-8763-ADA297ADBDB3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AB093BED-BC70-4F8F-8763-ADA297ADBDB3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4ACC4A02-C68F-4CC5-AA70-929AFA17EAFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4ACC4A02-C68F-4CC5-AA70-929AFA17EAFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4ACC4A02-C68F-4CC5-AA70-929AFA17EAFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4ACC4A02-C68F-4CC5-AA70-929AFA17EAFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60EF1FAC-7D5D-4D9C-B6EA-D31184DBBF8A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60EF1FAC-7D5D-4D9C-B6EA-D31184DBBF8A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60EF1FAC-7D5D-4D9C-B6EA-D31184DBBF8A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60EF1FAC-7D5D-4D9C-B6EA-D31184DBBF8A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AF84830C-8829-4DF4-897A-80A071CE2019}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF84830C-8829-4DF4-897A-80A071CE2019}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF84830C-8829-4DF4-897A-80A071CE2019}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF84830C-8829-4DF4-897A-80A071CE2019}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AB093BED-BC70-4F8F-8763-ADA297ADBDB3} = {330295B7-1CBF-41D1-825B-10873E93CC2C}
+		{4ACC4A02-C68F-4CC5-AA70-929AFA17EAFD} = {330295B7-1CBF-41D1-825B-10873E93CC2C}
+		{60EF1FAC-7D5D-4D9C-B6EA-D31184DBBF8A} = {330295B7-1CBF-41D1-825B-10873E93CC2C}
+		{AF84830C-8829-4DF4-897A-80A071CE2019} = {330295B7-1CBF-41D1-825B-10873E93CC2C}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+        <Description>Roblox gRPC client defaults.</Description>
+
+        <Version>1.2.4</Version>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Grpc.Core" Version="2.46.6" />
+		<PackageReference Include="Grpc.Net.Client" Version="2.63.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\api-control-plane\Roblox.Grpc.Client.ApiControlPlane.csproj" />
+	  <ProjectReference Include="..\common\Roblox.Grpc.Common.csproj" />
+      <ProjectReference Include="..\prometheus\Roblox2.GrpcPrometheus.csproj" />
+
+        
+	   <PackageReference Include="Roblox.ApplicationContext" Version="1.2.4" />
+	   <PackageReference Include="Roblox.Instrumentation" Version="1.2.4" />
+	   <PackageReference Include="Roblox.RequestContext" Version="1.2.4" />
+	</ItemGroup>
+
+</Project>

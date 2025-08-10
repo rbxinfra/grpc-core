@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<Description>Shared interceptors for Roblox Service Clients.</Description>
+
+        <Version>1.2.4</Version>
+    </PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Grpc.Core" Version="2.46.6" />
+	</ItemGroup>
+
+</Project>
