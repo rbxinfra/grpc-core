@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <Description>Shared gRPC client used to communicate with the System Events Service.</Description>
+
+		<TargetFramework>net8.0</TargetFramework>
+        <Version>1.0.1</Version>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Roblox.Instrumentation" Version="1.2.4" />
+        <PackageReference Include="Roblox.ApplicationContext" Version="1.2.4" />
+
+        <PackageReference Include="Roblox.Systemevents.Systemevents.V1.SystemEventsAPI.Client" Version="1.0.1" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\..\client-defaults\Roblox.Grpc.ClientDefaults.csproj" />
+    </ItemGroup>
+
+</Project>
