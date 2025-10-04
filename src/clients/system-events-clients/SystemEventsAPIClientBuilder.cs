@@ -22,7 +22,7 @@ public class ApiClientBuilder
     /// <summary>
     /// The base authority value.
     /// </summary>
-    public const string BaseAuthorityValue = "roblox.games.jobsstate.v1";
+    public const string BaseAuthorityValue = "roblox.systemevents.systemevents.v1";
 
     /// <summary>
     /// Gets the <see cref="GrpcClientBuilder"/>
